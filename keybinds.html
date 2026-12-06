@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>keybinds</title>
+<style>
+:root{
+  --bg:#16161e; --panel:#1c1d29; --line:#2a2c3d;
+  --text:#c0caf5; --dim:#6b7194;
+  --lav:#bb9af7; --sky:#7dcfff; --peach:#ff9e64; --mint:#9ece6a;
+  --key:#262839; --key-edge:#0f1018;
+  --mono: "JetBrainsMono Nerd Font","JetBrains Mono","Fira Code",ui-monospace,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box;margin:0}
+html,body{min-height:100%}
+body{
+  background:
+    radial-gradient(900px 500px at 85% -10%, rgba(187,154,247,.12), transparent 60%),
+    radial-gradient(700px 500px at -5% 105%, rgba(125,207,255,.10), transparent 60%),
+    var(--bg);
+  color:var(--text); font-family:var(--mono); font-size:14px; line-height:1.5;
+  padding:clamp(20px,4vw,56px);
+}
+.wrap{max-width:1100px;margin:0 auto}
+header{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:32px}
+h1{font-size:clamp(28px,4vw,40px);font-weight:700;letter-spacing:-.02em;color:var(--lav)}
+header p{color:var(--dim)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:20px}
+section{
+  background:var(--panel); border:1px solid var(--line); border-radius:14px;
+  padding:18px 20px 12px;
+}
+h2{font-size:14px;font-weight:600;margin-bottom:10px;display:flex;align-items:center;gap:10px}
+h2::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c,var(--lav))}
+h2{color:var(--c,var(--lav))}
+.row{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:9px 0;border-top:1px solid var(--line)}
+.row:first-of-type{border-top:0}
+.desc{color:var(--text)}
+.desc small{color:var(--dim);font-size:12px;margin-left:6px}
+.keys{display:flex;gap:5px;align-items:center;flex-shrink:0}
+kbd{
+  font:inherit;font-size:12px;font-weight:600;color:var(--text);
+  background:var(--key); padding:3px 9px; border-radius:6px;
+  border:1px solid #34374d; border-bottom-width:3px; border-bottom-color:var(--key-edge);
+  min-width:26px; text-align:center;
+}
+kbd.mod{color:var(--c,var(--lav))}
+.plus{color:var(--dim);font-size:11px}
+footer{margin-top:28px;color:var(--dim);font-size:12px}
+footer b{color:var(--lav);font-weight:600}
+@media (max-width:420px){.row{flex-direction:column;align-items:flex-start;gap:6px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>keybinds</h1>
+    <p>SUPER is your main mod</p>
+  </header>
+
+  <div class="grid">
+
+    <section style="--c:var(--lav)">
+      <h2>apps</h2>
+      <div class="row"><span class="desc">Terminal <small>kitty</small></span><span class="keys"><kbd class="mod">SUPER</kbd><span class="plus">+</span><kbd>Return</kbd></span></div>
+      <div class="row"><span class="desc">App launcher <small>rofi</small></span><span class="keys"><kbd class="mod">SUPER</kbd><span class="plus">+</span><kbd>D</kbd></span></div>
+      <div class="row"><span class="desc">Browser <small>Firefox</small></span><span class="keys"><kbd class="mod">SUPER</kbd><span class="plus">+</span><kbd>F</kbd></span></div>
+      <div class="row"><span class="desc">File manager <small>nautilus</small></span><span class="keys"><kbd class="mod">SUPER</kbd><span class="plus">+</span><kbd>E</kbd></span></div>
+      <div class="row"><span class="desc">Clipboard history <small>rofi</small></span><span class="keys"><kbd class="mod">SUPER</kbd><span class="plus">+</span><kbd>C</kbd></span></div>
+    </section>
+
+    <section style="--c:var(--sky)">
+      <h2>widgets</h2>
+      <div class="row"><span class="desc">Monitors</span><span class="keys"><kbd class="mod">SUPER</kbd><span class="plus">+</span><kbd>M</kbd></span></div>
+      <div class="row"><span class="desc">Music</span><span class="keys"><kbd class="mod">SUPER</kbd><span class="plus">+</span><kbd>Q</kbd></span></div>
+      <div class="row"><span class="desc">Battery</span><span class="keys"><kbd class="mod">SUPER</kbd><span class="plus">+</span><kbd>B</kbd></span></div>
+      <div class="row"><span class="desc">Wallpaper</span><span class="keys"><kbd class="mod">SUPER</kbd><span class="plus">+</span><kbd>W</kbd></span></div>
+      <div class="row"><span class="desc">Calendar</span><span class="keys"><kbd class="mod">SUPER</kbd><span class="plus">+</span><kbd>S</kbd></span></div>
+      <div class="row"><span class="desc">Network</span><span class="keys"><kbd class="mod">SUPER</kbd><span class="plus">+</span><kbd>N</kbd></span></div>
+      <div class="row"><span class="desc">Volume control</span><span class="keys"><kbd class="mod">SUPER</kbd><span class="plus">+</span><kbd>V</kbd></span></div>
+      <div class="row"><span class="desc">FocusTime</span><span class="keys"><kbd class="mod">SUPER</kbd><span class="plus">+</span><kbd>SHIFT</kbd><span class="plus">+</span><kbd>T</kbd></span></div>
+    </section>
+
+    <section style="--c:var(--peach)">
+      <h2>windows</h2>
+      <div class="row"><span class="desc">Close window / widget</span><span class="keys"><kbd class="mod">ALT</kbd><span class="plus">+</span><kbd>F4</kbd></span></div>
+      <div class="row"><span class="desc">Toggle floating</span><span class="keys"><kbd class="mod">SUPER</kbd><span class="plus">+</span><kbd>SHIFT</kbd><span class="plus">+</span><kbd>F</kbd></span></div>
+      <div class="row"><span class="desc">Move focus</span><span class="keys"><kbd class="mod">SUPER</kbd><span class="plus">+</span><kbd>←</kbd><kbd>↑</kbd><kbd>↓</kbd><kbd>→</kbd></span></div>
+      <div class="row"><span class="desc">Move window</span><span class="keys"><kbd class="mod">SUPER</kbd><span class="plus">+</span><kbd class="mod">CTRL</kbd><span class="plus">+</span><kbd>←↑↓→</kbd></span></div>
+    </section>
+
+    <section style="--c:var(--mint)">
+      <h2>system</h2>
+      <div class="row"><span class="desc">Lock screen</span><span class="keys"><kbd class="mod">SUPER</kbd><span class="plus">+</span><kbd>L</kbd></span></div>
+      <div class="row"><span class="desc">Screenshot</span><span class="keys"><kbd>Print</kbd></span></div>
+      <div class="row"><span class="desc">Screenshot <small>edit</small></span><span class="keys"><kbd class="mod">SHIFT</kbd><span class="plus">+</span><kbd>Print</kbd></span></div>
+    </section>
+
+  </div>
+
+  <footer>tip: <b>SUPER + D</b> if you forget anything else</footer>
+</div>
+</body>
+</html>
